@@ -1,0 +1,14 @@
+{
+  "blogs": [
+    {
+      "title": "The Beauty of Nature",
+      "category": "Lifestyle",
+      "content": "the Nature is the true ......",
+      "image": "",
+      "video": "",
+      "updatedAt": "2026-12-06T19:56:59.463Z",
+      "id": "SNrX6Y6euts"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
